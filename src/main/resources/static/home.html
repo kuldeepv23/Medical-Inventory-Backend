@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MedStore Dashboard</title>
+    <link rel="stylesheet" href="../static/style.css" />
+    <style>
+        /* --- BLUE THEME HOME PAGE --- */
+        body {
+          margin: 0;
+          font-family: "Poppins", sans-serif;
+          background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+          color: #0d1b2a;
+          overflow-x: hidden;
+        }
+
+        /* Navbar */
+        .navbar {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 18px 40px;
+          background: linear-gradient(90deg, #1565c0, #1976d2);
+          color: white;
+          box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+          position: sticky;
+          top: 0;
+          z-index: 100;
+        }
+
+        .logo {
+          font-size: 1.4rem;
+          font-weight: 700;
+          letter-spacing: 1px;
+        }
+
+        .nav-links {
+          display: flex;
+          gap: 20px;
+        }
+
+        .nav-item {
+          color: white;
+          text-decoration: none;
+          font-weight: 500;
+          padding: 6px 14px;
+          border-radius: 20px;
+          transition: all 0.3s ease;
+        }
+
+        .nav-item:hover {
+          background: rgba(255, 255, 255, 0.2);
+          transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          padding: 100px 20px 60px;
+          background: radial-gradient(circle at 20% 30%, #64b5f6 0%, transparent 50%),
+                      radial-gradient(circle at 80% 70%, #90caf9 0%, transparent 50%);
+          position: relative;
+          overflow: hidden;
+        }
+
+        .hero h1 {
+          font-size: 2.8rem;
+          color: #0d47a1;
+          margin-bottom: 10px;
+          animation: fadeInDown 1s ease;
+        }
+
+        .hero p {
+          max-width: 700px;
+          font-size: 1.2rem;
+          color: #333;
+          margin-bottom: 25px;
+          animation: fadeIn 1.2s ease;
+        }
+
+        .hero button {
+          background: #1976d2;
+          border: none;
+          color: white;
+          padding: 12px 30px;
+          border-radius: 25px;
+          font-size: 1.1rem;
+          cursor: pointer;
+          box-shadow: 0 4px 10px rgba(25, 118, 210, 0.3);
+          transition: all 0.3s ease;
+          animation: fadeInUp 1.5s ease;
+        }
+
+        .hero button:hover {
+          background: #1565c0;
+          transform: scale(1.05);
+        }
+
+        /* Floating Cards */
+        .cards {
+          display: flex;
+          justify-content: center;
+          flex-wrap: wrap;
+          gap: 25px;
+          padding: 60px 20px;
+        }
+
+        .card {
+          background: white;
+          border-radius: 16px;
+          width: 280px;
+          padding: 30px 20px;
+          text-align: center;
+          box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+          transition: transform 0.4s ease, box-shadow 0.4s ease;
+          animation: floatUp 1.5s ease forwards;
+        }
+
+        .card:hover {
+          transform: translateY(-10px);
+          box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .card img {
+          width: 60px;
+          height: 60px;
+          margin-bottom: 15px;
+        }
+
+        .card h3 {
+          color: #0d47a1;
+          margin-bottom: 10px;
+          font-size: 1.3rem;
+        }
+
+        .card p {
+          color: #555;
+          font-size: 0.95rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+          from { opacity: 0; transform: translateY(-30px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+          from { opacity: 0; transform: translateY(30px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+          from { opacity: 0; }
+          to { opacity: 1; }
+        }
+
+        @keyframes floatUp {
+          0% { opacity: 0; transform: translateY(30px); }
+          100% { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Footer */
+        footer {
+          text-align: center;
+          padding: 20px;
+          background: #1565c0;
+          color: white;
+          margin-top: 60px;
+        }
+
+    </style>
+</head>
+<body>
+<header class="navbar">
+    <div class="logo">💊 MedStore</div>
+    <nav class="nav-links">
+        <a href="index.html" class="nav-item">Home</a>
+        <a href="medicines.html" class="nav-item">Medicines</a>
+        <a href="suppliers.html" class="nav-item">Suppliers</a>
+        <a href="stocks.html" class="nav-item">Stocks</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to MedStore</h1>
+    <p>Manage medicines, suppliers, and stock effortlessly in one modern dashboard. Keep your medical store organized and up to date with real-time inventory management.</p>
+    <button onclick="window.location.href='medicines.html'">Explore Medicines →</button>
+</section>
+
+<section class="cards">
+    <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2965/2965567.png" alt="Medicine Icon">
+        <h3>Medicine Management</h3>
+        <p>Add, edit, and organize all your medicines with ease and accuracy.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/4149/4149723.png" alt="Supplier Icon">
+        <h3>Trusted Suppliers</h3>
+        <p>Maintain supplier details and build long-term partnerships seamlessly.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5861/5861366.png" alt="Stock Icon">
+        <h3>Stock Updates</h3>
+        <p>Track every medicine’s availability in real-time with smart alerts.</p>
+    </div>
+</section>
+
+<footer>
+    © 2025 MedStore | Smart Medicine Management System
+</footer>
+
+</body>
+</html>

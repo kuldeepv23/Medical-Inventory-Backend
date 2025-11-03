@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MedStore | Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+          margin: 0;
+          height: 100vh;
+          background: linear-gradient(135deg, #4e73df, #224abe);
+          font-family: "Poppins", sans-serif;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          color: white;
+          overflow: hidden;
+        }
+        h1 {
+          font-size: 2.6rem;
+          margin-bottom: 12px;
+          text-align: center;
+          letter-spacing: 0.5px;
+          animation: fadeInDown 0.8s ease-out;
+        }
+        p {
+          font-size: 1.2rem;
+          margin-bottom: 30px;
+          opacity: 0.9;
+          animation: fadeIn 1s ease-out;
+        }
+        button {
+          background: #fff;
+          color: #224abe;
+          border: none;
+          padding: 14px 30px;
+          border-radius: 50px;
+          cursor: pointer;
+          margin: 10px;
+          font-weight: 600;
+          font-size: 1rem;
+          transition: all 0.3s ease;
+          box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        button:hover {
+          transform: scale(1.05);
+          background: #f3f6ff;
+        }
+        footer {
+          position: absolute;
+          bottom: 12px;
+          font-size: 0.9rem;
+          opacity: 0.8;
+        }
+        @keyframes fadeInDown {
+          from {opacity: 0; transform: translateY(-20px);}
+          to {opacity: 1; transform: translateY(0);}
+        }
+        @keyframes fadeIn {
+          from {opacity: 0;}
+          to {opacity: 1;}
+        }
+    </style>
+</head>
+<body>
+<h1>🏥 MedStore</h1>
+<p>Smart Medical Inventory System for Medicines, Stocks & Suppliers</p>
+
+<button onclick="window.location.href='home.html'">Home Page</button>
+<button onclick="alert('Developed by Kuldeep Vishwakarma © 2025')">About App</button>
+
+<footer>© 2025 MedStore | Built with ❤️ by Kuldeep Vishwakarma</footer>
+</body>
+</html>

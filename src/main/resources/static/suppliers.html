@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MedStore - Suppliers</title>
+    <link rel="stylesheet" href="../static/style.css" />
+</head>
+<body>
+<header class="navbar">
+    <div class="logo">💊 MedStore</div>
+    <nav class="nav-links">
+        <a href="../static/index.html" class="nav-item">Home</a>
+        <a href="medicines.html" class="nav-item">Medicines</a>
+        <a href="suppliers.html" class="nav-item">Suppliers</a>
+        <a href="stocks.html" class="nav-item">Stocks</a>
+    </nav>
+</header>
+
+<main>
+    <section id="suppliers" class="tab-content active">
+        <h2>Suppliers</h2>
+        <form id="supplierForm" class="form-row">
+            <input id="s_name" placeholder="Supplier Name" required />
+            <input id="s_contact" placeholder="Contact" required />
+            <input id="s_email" placeholder="Email" required />
+            <button type="submit" class="btn-primary">Add Supplier</button>
+        </form>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Contact</th>
+                    <th>Email</th>
+                    <th>Action</th>
+                </tr>
+                </thead>
+                <tbody id="supplierTable"></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+<script src="../static/script/suppliers.js"></script>
+<script src="../static/script/common.js"></script>
+
+</body>
+</html>
+

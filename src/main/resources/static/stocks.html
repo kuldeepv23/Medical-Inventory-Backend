@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MedStore - Stock</title>
+  <link rel="stylesheet" href="../static/style.css" />
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">💊 MedStore</div>
+  <nav class="nav-links">
+    <a href="../static/index.html" class="nav-item">Home</a>
+    <a href="medicines.html" class="nav-item">Medicines</a>
+    <a href="suppliers.html" class="nav-item">Suppliers</a>
+    <a href="stocks.html" class="nav-item">Stocks</a>
+  </nav>
+</header>
+
+<main>
+  <section id="stocks" class="tab-content active">
+    <h2>Stock Management</h2>
+
+    <!-- Stock Form -->
+    <form id="stockForm">
+      <div class="searchable-select">
+        <label for="stock_medicineSelect">Select Medicine:</label>
+        <select id="stock_medicineSelect"></select>
+      </div>
+
+      <div>
+        <label for="stock_quantity">Quantity:</label>
+        <input type="number" id="stock_quantity" min="1" required>
+      </div>
+
+      <button type="submit" class="add">Add / Update Stock</button>
+    </form>
+
+    <!-- Check Availability -->
+    <div style="margin-top:10px;">
+      <button type="button" id="checkBtn" class="check">Check Availability</button>
+    </div>
+
+    <div id="searchResult"></div>
+    <hr>
+
+    <h3>Available Stocks</h3>
+    <table>
+      <thead>
+      <tr>
+        <th>ID</th>
+        <th>Medicine</th>
+        <th>Quantity</th>
+      </tr>
+      </thead>
+      <tbody id="stockTable"></tbody>
+    </table>
+  </section>
+</main>
+
+<script src="../static/script/common.js"></script>
+<script src="../static/script/stocks.js"></script>
+
+</body>
+</html>
+
