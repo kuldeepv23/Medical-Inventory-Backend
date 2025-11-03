@@ -84,7 +84,7 @@ The **Medical Inventory Management System** helps you keep track of medicines, m
 
 **Kuldeep Vishwakarma**  
 💼 Java Developer | Spring Boot | REST APIs | MySQL  
-📧 [Email Me](mailto:kuldeepv2311@example.com)  
+📧 [Email Me](mailto:kuldeepv2311@gmail.com)  
 🌐 [LinkedIn Profile](https://www.linkedin.com/in/kuldeepvishwakarma23/)
 
 ---
